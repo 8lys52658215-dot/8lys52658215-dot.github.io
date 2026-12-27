@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://8lys52658215-dot.github.io/sitemap.xml
